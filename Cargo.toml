@@ -1,0 +1,8 @@
+[package]
+name = "mission-director"
+version = "1.0.0"
+edition = "2021"
+description = "Prerequisite-driven mission progression and reward tracking for game prototypes"
+license = "MIT"
+
+[dependencies]
